@@ -1,6 +1,6 @@
 import React, {useState} from 'react'
 
-const Search = () => {
+const Search = (props) => {
     const [search, setSearch] = useState({
         search: ''
     })
@@ -11,9 +11,11 @@ const Search = () => {
             ...search,
             [name]: value
         });
+
+        props.handleSearch(value);
     }
 
-    console.log(search)
+    //console.log(search)
 
   return (
     <div>
