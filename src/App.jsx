@@ -4,6 +4,7 @@ import Col from 'react-bootstrap/Col';
 
 import './App.css'
 import CountryApp from './components/CountryApp'
+import Search from './components/Search'
 
 function App() {
 
@@ -14,6 +15,10 @@ function App() {
         <Col>
           <h1>Country App</h1>
         </Col>
+      </Row>
+
+      <Row className="bg-dark text-white h-100 d-flex align-items-center justify-content-center pt-5">
+        <Search />
       </Row>
 
       <Row className="bg-dark text-white h-100 d-flex align-items-center justify-content-center pt-5">
